@@ -10,4 +10,8 @@
   f. meteor-seo<br />
   g. build for web&app and deploy
  
+2. Service
+  a. Search Fitness info through YouTube API
+  b. Define user's needs about fitness service.
+  c. ...
 
