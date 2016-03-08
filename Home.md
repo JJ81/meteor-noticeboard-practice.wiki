@@ -1,4 +1,4 @@
-#Welcome to the meteor-noticeboard-practice wiki!
+###Welcome to the meteor-noticeboard-practice wiki!
 
 ####TODO List<br />
 1. Integrated with Third party<br />
