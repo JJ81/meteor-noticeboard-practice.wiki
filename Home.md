@@ -9,6 +9,7 @@
   e. meteorflux<br />
   f. meteor-seo<br />
   g. build for web&app and deploy
+  h. file upload (resize image and upload the the AWS S3)
  
 #####2. Service
   a. Search Fitness info through YouTube API<br />
