@@ -1,12 +1,13 @@
-Welcome to the meteor-noticeboard-practice wiki!
+#Welcome to the meteor-noticeboard-practice wiki!
 
-TODO List
-1. Integrated with Third party
-  a. Editor module
-  b. webScrap module
-  c. velocity
-  d. apply meteor's animation
-  e. meteorflux
-  f. meteor-seo
+##TODO List<br />
+1. Integrated with Third party<br />
+  a. Editor module<br />
+  b. webScrap module<br />
+  c. velocity<br />
+  d. apply meteor's animation<br />
+  e. meteorflux<br />
+  f. meteor-seo<br />
+  g. build for web&app and deploy
  
 
